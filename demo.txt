@@ -1,0 +1,36 @@
+Talk2Doc Demo Flow
+==================
+
+1. Landing Overview
+   - Highlight the hero section (logo, tagline “Find care that speaks your language.”)
+   - Mention that the blue gradient and glass filters set the premium look.
+
+2. Search & Filters
+   - Type “Gangnam” into the search input.
+   - Show how language/specialty/region filters glow when active.
+   - Switch sort between Nearest and Highest Rated.
+
+3. Hospital Card Interaction
+   - Hover a card to show the lift animation.
+   - Toggle the heart favorite bounce.
+   - Click “View Details” to open a hospital page and point out the translator badge plus similar hospitals.
+
+4. Chatbot Recommendation
+   - Open the floating bot button (note the speech bubble that invites the user).
+   - Type a symptom query like “I have stomach pain in Seoul.”
+   - Emphasize that the response includes formatted Markdown and clickable hospital tiles (Call, View Details, Book, Show on Map).
+
+5. Booking CTA
+   - In a recommended hospital card, click the new “Book” button to jump to the detail page `#booking`.
+   - Describe how this supports immediate action for translators or appointments.
+
+6. Workflow Primer
+   - Scroll down to “How Talk2Doc Works” and walk through each step.
+   - Reinforce that users go from language selection → AI chat → booking → review.
+
+7. Wrap-up
+   - Mention that every hospital comes from the curated Korean dataset.
+   - Encourage trying different user languages to see the UI and chatbot switch translations automatically.
+
+
+

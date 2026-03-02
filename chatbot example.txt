@@ -1,0 +1,16 @@
+Useful Chatbot Prompts
+======================
+
+1. I have chest pain and shortness of breath—can you find a hospital with cardiology specialists?
+2. My toddler has a high fever and cough; which pediatric hospitals can help?
+3. I need urgent care after a sports injury—who handles fractures or joint issues nearby?
+4. I’m looking for dermatology clinics for acne treatment. Any recommendations?
+5. I am pregnant and need obstetrics support with translators—where should I go?
+6. My ears and throat hurt; can you suggest an ENT clinic that speaks English?
+7. I might need general surgery—who offers surgical consultations?
+8. I’m experiencing frequent headaches; which hospitals specialize in neurology?
+9. Is there a dental clinic familiar with international patients?
+10. I want laser eye correction. Any ophthalmology centers with translators?
+11. Do you know hospitals that offer rehabilitation or physical therapy programs?
+12. I prefer oriental medicine and acupuncture—where can I find those services?
+
