@@ -36,9 +36,7 @@ Existing platforms either target Korean locals or cater to medical tourists. The
 
 ## Demo
 
-<div align="center">
-  <img src="public/assets/talk2doc.gif" alt="Talk2Doc demo" width="320" />
-</div>
+<img src="public/assets/talk2doc.gif" alt="Talk2Doc demo" width="100%" />
 
 ---
 
